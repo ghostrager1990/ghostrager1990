@@ -1,0 +1,33 @@
+{
+  "RAM-Cleaner-Standby-Purger": {
+    "v1.1.0/RamCleaner-v1.1.0-win-x64-slim.zip": 1,
+    "v1.1.0/RamCleaner-v1.1.0-win-x64.zip": 1,
+    "v1.0.2/RamCleaner-v1.0.2-win-x64.zip": 2,
+    "v1.0.1/RamCleaner-v1.0.1-win-x64.zip": 25,
+    "v1.0.0/RamCleaner-v1.0.0-win-x64.zip": 2
+  },
+  "ShaderPurge": {
+    "v1.2.0/ShaderPurge-v1.2.0-win-x64-slim.zip": 1,
+    "v1.2.0/ShaderPurge-v1.2.0-win-x64.zip": 2,
+    "v1.1.1/ShaderPurge-v1.1.1-win-x64-slim.zip": 2,
+    "v1.1.1/ShaderPurge-v1.1.1-win-x64.zip": 2,
+    "v1.1/ShaderPurge.exe": 28,
+    "v1.0.0/ShaderPurge.exe": 13
+  },
+  "NetPulseShaper": {
+    "v2.0.0/NetPulseShaper-v2.0.0-win-x64-slim.zip": 1,
+    "v2.0.0/NetPulseShaper-v2.0.0-win-x64.zip": 1,
+    "v1.1.0/NetPulseShaper-v1.1.0-win-x64.zip": 1,
+    "v1.0.1/NetPulseShaper-v1.0.1-win-x64.zip": 1,
+    "v1.0.0/NetPulseShaper_Setup_v1.0.0.exe": 9
+  },
+  "PhotonTray": {
+    "v1.3.0/PhotonTray-v1.3.0-win-x64-slim.zip": 1,
+    "v1.3.0/PhotonTray-v1.3.0-win-x64.zip": 1,
+    "v1.2.0/PhotonTray-v1.2.0-win-x64-slim.zip": 3,
+    "v1.2.0/PhotonTray-v1.2.0-win-x64.zip": 1,
+    "v1.1.0/PhotonTray-v1.1.0-win-x64-slim.zip": 2,
+    "v1.1.0/PhotonTray-v1.1.0-win-x64.zip": 1,
+    "v1.0.0/PhotonTray.exe": 5
+  }
+}
