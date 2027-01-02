@@ -19,7 +19,7 @@ Independent developer behind **Stanorius Software** — building lightweight, ze
 
 ### 🧩 Browser Extension
 
-- **[StoryCompass](https://github.com/ghostrager1990/storycompass)** (`v1.0.3`) — Zero-backend FanFiction.net advanced search & filter extension for Chrome, Edge, Brave & Firefox (`Manifest V3`).
+- **[StoryCompass](https://github.com/ghostrager1990/storycompass)** (`v1.0.3` · **[Install on Edge](https://microsoftedge.microsoft.com/addons/detail/kjhdaopngglodkmecmklleidkcipdedn)**) — Zero-backend FanFiction.net advanced search & filter extension for Chrome, Edge, Brave & Firefox (`Manifest V3`).
 
 ### 🌐 Live Web Apps *(100% Client-Side, Zero Uploads)*
 
