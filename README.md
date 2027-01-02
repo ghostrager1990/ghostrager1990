@@ -17,6 +17,10 @@ Independent developer behind **Stanorius Software** — building lightweight, ze
 | **[PhotonTray](https://github.com/ghostrager1990/PhotonTray)** | `v1.3.0` | Windows 11 DDC/CI brightness & contrast tray flyout with automatic HDR SDR-brightness (`.NET 8`) |
 | **[RAM Cleaner & Standby Purger](https://github.com/ghostrager1990/RAM-Cleaner-Standby-Purger)** | `v1.1.0` | Native NT kernel standby list & working set purger with game-pause exclusions (`.NET 8`) |
 
+### 🧩 Browser Extension
+
+- **[StoryCompass](https://github.com/ghostrager1990/storycompass)** (`v1.0.3`) — Zero-backend FanFiction.net advanced search & filter extension for Chrome, Edge, Brave & Firefox (`Manifest V3`).
+
 ### 🌐 Live Web Apps *(100% Client-Side, Zero Uploads)*
 
 - **[ClipZap](https://www.clipzap.site/)** — In-browser video trimmer, GIF maker, crop/letterbox tool, PNG frame grabber & lossless WAV audio extractor.

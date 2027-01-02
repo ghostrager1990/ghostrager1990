@@ -31,6 +31,7 @@ jobs:
               "ShaderPurge",
               "NetPulseShaper",
               "PhotonTray",
+              "storycompass",
           ]
           STATE_FILE = "data/download_counts.json"
 
