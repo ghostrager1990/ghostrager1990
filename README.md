@@ -23,7 +23,7 @@ Independent developer behind **Stanorius Software** — building lightweight, ze
 
 ### 🌐 Live Web Apps *(100% Client-Side, Zero Uploads)*
 
-- **[ClipZap](https://www.clipzap.site/)** — In-browser video trimmer, GIF maker, crop/letterbox tool, PNG frame grabber & lossless WAV audio extractor.
+- **[ClipZap](https://www.clipzap.site/)** — In-browser video studio: multi-trim with transitions, GIF maker, crop/blur pad, 16 live filters & FX, keyframe blur boxes, animated text, auto subtitles via opt-in local Whisper AI (1 Word / 2–3 Words / Full Line), 3×3 contact sheets, audio mix/WAV extraction, crash recovery & Light/Dark mode.
 - **[Sarkar Resizer](https://sarkar-resizer.vercel.app/)** — Photo & signature optimizer for SSC, UPSC, IBPS, NTA NEET/JEE, RRB & Indian Passport forms (20–50 KB limits, DOP stamp, signature whitening).
 
 ### 🛒 Digital Store & Support
