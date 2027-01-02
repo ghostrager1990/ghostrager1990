@@ -15,7 +15,7 @@ Independent developer behind **Stanorius Software** — building lightweight, ze
 | **[ShaderPurge](https://github.com/ghostrager1990/ShaderPurge)** | `v1.2.0` | Universal GPU driver, Direct3D, Vulkan & game launcher shader cache optimizer (`.NET 9`) |
 | **[NetPulseShaper](https://github.com/ghostrager1990/NetPulseShaper)** | `v2.0.0` | Passive WinDivert network monitor, native Firewall COM control & Route Radar (`.NET 10`) |
 | **[PhotonTray](https://github.com/ghostrager1990/PhotonTray)** | `v1.3.0` | Windows 11 DDC/CI brightness & contrast tray flyout with automatic HDR SDR-brightness (`.NET 8`) |
-| **[RAM Cleaner & Standby Purger](https://github.com/ghostrager1990/RAM-Cleaner-Standby-Purger)** | `v1.1.0` | Native NT kernel standby list & working set purger with game-pause exclusions (`.NET 8`) |
+| **[RAM Cleaner & Standby Purger](https://github.com/ghostrager1990/RAM-Cleaner-Standby-Purger)** | `v2.0.0` | Wide dark studio UI, native NT kernel purger, standby trigger, dynamic `%` tray icon, top 12 trimmer, `Ctrl+Alt+M` hotkey & 0.5 ms timer (`.NET 8`) |
 
 ### 🧩 Browser Extension
 
